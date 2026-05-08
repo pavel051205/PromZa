@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>PromZa - Promocionales para tu Marca</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    </head>
+    <body>
+
+        <header class="hero">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <h1>Promocionales que potencian <br><span>TU MARCA</span></h1>
+                    <p>Los mejores productos personalizados para un impacto visual único.</p>
+                    <a href="#productos" class="btn-primary">Explorar productos</a>
+                </div>
+                <div class="hero-image">
+                    <div class="placeholder-img"> <img src="imgs/products.png"> </div>
+                </div>
+            </div>
+        </header>
+
+        <section class="services container">
+            <h2 class="section-title">Servicios</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="icon">👕</div>
+                    <h3>Personalización</h3>
+                    <p>Artículos con tu logo y diseño exclusivo.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon">🖨️</div>
+                    <h3>Impresión de Calidad</h3>
+                    <p>Tecnología para resultados nítidos y duraderos.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon">⚡</div>
+                    <h3>Trabajos Urgentes</h3>
+                    <p>Producción rápida para entregas exprés sin perder calidad.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon">🚢</div>
+                    <h3>Importaciones</h3>
+                    <p>
+                        Traemos productos innovadores y de tendencia desde distintos países.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="about">
+            <div class="about-banner">
+                <div class="about-text">
+                    <h2>¿Qué hacemos?</h2>
+                    <p>
+                        Desarrollamos artículos promocionales hechos en México,
+                        con proveedores confiables y procesos de producción eficientes.
+                        Contamos con taller de impresión propio y los mejores procesos
+                        de control de calidad.
+                    </p>
+                    <a href="docs/Presentacion.pdf" class="btn-primary">Más sobre que hacemos</a>
+                </div>
+            </div>
+
+        <section id="productos" class="products container">
+            <h2 class="section-title">Nuestros Productos</h2>
+            <p class="subtitle">Catálogo Popular</p>
+
+            <div class="products-slider">
+                <button class="slider-btn prev">‹</button>
+
+                <div class="slider-track">
+                    <div class="product-item">
+                        <img src="imgs/termos.png" alt="Termos">
+                        <p>Termos</p>
+                    </div>
+                    <div class="product-item">
+                        <img src="imgs/tazas.png" alt="Tazas">
+                        <p>Tazas</p>
+                    </div>
+                    <div class="product-item">
+                        <img src="imgs/mochilas.png" alt="Mochilas">
+                        <p>Mochilas</p>
+                    </div>
+                    <div class="product-item">
+                        <img src="imgs/libreta.png" alt="Libretas">
+                        <p>Libretas</p>
+                    </div>
+                </div>
+
+                <button class="slider-btn next">›</button>
+            </div>
+
+            <!-- BOTÓN + MENÚ -->
+            <div class="center">
+                <div class="products-menu-wrapper">
+                    <a href="#" class="btn-primary" id="toggleProductsMenu">
+                        Ver todos los productos
+                    </a>
+
+                    <div class="products-menu" id="productsMenu">
+                        <a href="https://online.flippingbook.com/view/939406/">Catalogo de articulos promocionales 2026</a>
+                        <a href="https://catalogo.promocionalesenlinea.com/catalogo2025-26/">Catalogo 2025 - 26</a>
+                        <a href="https://promocionalesweb.com/promocionalesweb/">Catalogo 2024 - 25</a>
+                        <a href="https://online.flippingbook.com/view/693581/">Catalogo G4</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about2">
+            <div class="about2-banner">
+                <div class="about2-text">
+                    <h2>Sobre Nosotros</h2>
+                    <p>En PromZa, nuestra misión es fortalecer la presencia de tu marca con soluciones promocionales de alta calidad. Trabajamos con pasión y compromiso para ofrecerte productos que destacan y dejan huella.</p>
+                    <a href="docs/Carta.pdf" class="btn-primary">Más sobre nosotros</a>
+                </div>
+            </div>
+        </section>
+        <br><br><br>
+
+        <footer class="footer">
+            <div class="container footer-grid">
+                <div class="footer-logo">
+                    <img src="imgs/logo.png" alt="PromZa">
+                    <p>Promocionales con fuerza</p>
+                </div>
+
+                <div class="footer-form">
+                    <h3>Contáctanos</h3>
+
+                    <input type="text" id="nombre" placeholder="Nombre">
+                    <input type="email" id="correo" placeholder="Correo">
+
+                    <button class="btn-submit" onclick="enviarCorreo()">
+                        Enviar
+                    </button>
+                </div>
+
+                <div class="footer-info">
+                    <p>O contáctanos directamente:</p>
+                    <a href="mailto:Karlar.promza@gmail.com" class="footer-btn"><i class="fas fa-envelope"></i></a>
+                    <a href="https://www.instagram.com/promza.promocionales?igsh=Zzdtdnp2b2xja2d5" target="_blank" class="footer-btn"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/share/1BogSEDcQD/?mibextid=wwXIfr" target="_blank" class="footer-btn"><i class="fab fa-facebook"></i></a>
+                    <a href="https://wa.me/5615045668" target="_blank" class="footer-btn"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://wa.me/5614074119" target="_blank" class="footer-btn"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </footer>
+
+
+
+        <script>
+            /* ================= PRINCIPAL IMAGE ================= */
+
+            const heroImage = document.querySelector('.hero-image img');
+
+            window.addEventListener('scroll', () => {
+                if (!heroImage) return;
+
+                const scrollY = window.scrollY;
+                const fadeStart = 100;   // empieza a desaparecer
+                const fadeEnd = 350;     // desaparece por completo
+
+                if (scrollY <= fadeStart) {
+                    heroImage.style.opacity = 1;
+                    heroImage.style.transform = 'translateY(0)';
+                } 
+                else if (scrollY >= fadeEnd) {
+                    heroImage.style.opacity = 0;
+                    heroImage.style.transform = 'translateY(40px)';
+                } 
+                else {
+                    const progress = (scrollY - fadeStart) / (fadeEnd - fadeStart);
+                    heroImage.style.opacity = 1 - progress;
+                    heroImage.style.transform = `translateY(${progress * 40}px)`;
+                }
+            });
+
+            /* ================= SERVICES ================= */
+
+            const serviceCards = document.querySelectorAll('.service-card');
+
+            function activateSingleCardOnScroll() {
+                let closestCard = null;
+                let closestDistance = Infinity;
+                const viewportCenter = window.innerHeight / 2;
+
+                serviceCards.forEach(card => {
+                    const rect = card.getBoundingClientRect();
+                    const cardCenter = rect.top + rect.height / 2;
+                    const distance = Math.abs(viewportCenter - cardCenter);
+
+                    if (distance < closestDistance) {
+                        closestDistance = distance;
+                        closestCard = card;
+                    }
+                });
+
+                serviceCards.forEach(card => card.classList.remove('active'));
+
+                if (closestCard) {
+                    closestCard.classList.add('active');
+                }
+            }
+
+            window.addEventListener('scroll', activateSingleCardOnScroll);
+            window.addEventListener('load', activateSingleCardOnScroll);
+
+            /* ================= CAROUSEL ================= */
+
+            document.addEventListener('DOMContentLoaded', () => {
+
+            const track = document.querySelector('.slider-track');
+            let slides = Array.from(track.children);
+
+            // 🔁 Duplicamos slides para efecto infinito real
+            slides.forEach(slide => {
+                track.appendChild(slide.cloneNode(true));
+            });
+
+            slides = Array.from(track.children);
+
+            let index = 0;
+            let slideWidth = slides[0].getBoundingClientRect().width;
+
+            // 🔄 Recalcula ancho al cambiar tamaño de pantalla
+            window.addEventListener('resize', () => {
+                slideWidth = slides[0].getBoundingClientRect().width;
+                track.style.transition = 'none';
+                track.style.transform = `translateX(-${index * slideWidth}px)`;
+            });
+
+            function moveToSlide(i, withTransition = true) {
+                track.style.transition = withTransition ? 'transform 0.6s ease' : 'none';
+                track.style.transform = `translateX(-${i * slideWidth}px)`;
+            }
+
+            function nextSlide() {
+                index++;
+                moveToSlide(index);
+
+                if (index >= slides.length / 2) {
+                    setTimeout(() => {
+                        index = 0;
+                        moveToSlide(index, false);
+                    }, 600);
+                }
+            }
+
+            function prevSlide() {
+                if (index === 0) {
+                    index = slides.length / 2;
+                    moveToSlide(index, false);
+                }
+
+                setTimeout(() => {
+                    index--;
+                    moveToSlide(index);
+                }, 20);
+            }
+
+            // ⏱ Auto slide
+            let autoSlide = setInterval(nextSlide, 3500);
+
+            function resetAutoSlide() {
+                clearInterval(autoSlide);
+                autoSlide = setInterval(nextSlide, 3500);
+            }
+
+            // 🎯 Botones
+            document.querySelector('.next').addEventListener('click', () => {
+                nextSlide();
+                resetAutoSlide();
+            });
+
+            document.querySelector('.prev').addEventListener('click', () => {
+                prevSlide();
+                resetAutoSlide();
+            });
+
+        });
+
+        /* ================= MAIL ================= */
+
+        function enviarCorreo() {
+        const nombre = document.getElementById("nombre").value.trim();
+        const correo = document.getElementById("correo").value.trim();
+
+        if (!nombre || !correo) {
+            alert("Por favor completa todos los campos");
+            return;
+        }
+
+        const asunto = encodeURIComponent(`Contacto desde la web - ${nombre}`);
+        const cuerpo = encodeURIComponent(
+            `Hola PromZa,\n\nMi nombre es ${nombre}.\nMi correo es: ${correo}\n\nMe gustaría recibir más información.`
+        );
+
+        window.location.href =
+            `mailto:promza@gmail.com?subject=${asunto}&body=${cuerpo}`;
+        }
+
+        /* ================= MINIMENU ================= */
+
+        document.addEventListener("DOMContentLoaded", () => {
+        const toggleBtn = document.getElementById("toggleProductsMenu");
+        const menu = document.getElementById("productsMenu");
+
+        if (!toggleBtn || !menu) return;
+
+        // abrir / cerrar con click
+        toggleBtn.addEventListener("click", (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            menu.classList.toggle("show");
+        });
+
+        // cerrar si se hace click fuera
+        document.addEventListener("click", () => {
+            menu.classList.remove("show");
+        });
+
+        // cerrar al mover la rueda del mouse
+        window.addEventListener("wheel", () => {
+            menu.classList.remove("show");
+        });
+    });
+        </script>
+    </body>
+</html>
